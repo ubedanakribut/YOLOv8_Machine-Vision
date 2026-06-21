@@ -1,0 +1,5 @@
+runs/
+*.pt
+EAS_Ubed_YOLO-1/
+.env
+__pycache__/
